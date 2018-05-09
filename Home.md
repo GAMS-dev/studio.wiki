@@ -2,6 +2,17 @@
 
 ## Frequently asked questions (FAQ)
 
+**Which platforms are supported?**
+
+| Platform | Asset | Comment |
+| --- | --- | --- |
+| macOS | studio-x.y.z.dmg | clang build on High Sierra |
+| Linux | studio-x.y.z.AppImage | gcc build delivered as [AppImage](https://appimage.org/) |
+| Windows 32-bit | studio-x.y.z-x86.dmg | VS 2015 build on Windows 10 |
+| Windows 64-bit | studio-x.y.z-x64.dmg | VS 2017 Community build on Windows 10 |
+
+
+
 **How can I fix crashes of GAMS Studio when using the Open or Save dialog?**
 
 As far as we know this issue is related to third party software, e.g. older versions of "Dell Backup and Recovery". We recommend to update, switch off or uninstall the software. 
