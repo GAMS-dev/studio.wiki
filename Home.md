@@ -11,7 +11,9 @@
 | Windows 32-bit | studio-x.y.z-x86.dmg | VS 2015 build on Windows 10 |
 | Windows 64-bit | studio-x.y.z-x64.dmg | VS 2017 Community build on Windows 10 |
 
+**On Microsoft Windows GAMS Studio does not start because of missing DLLs. What should I do?**
 
+Depending on your Microsoft Windows version some Visual C++ Redistributable dependencies might be missing. To solve the issue you have to install [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145) or [Visual C++ Redistributable for Visual Studio 2017](https://www.visualstudio.com/downloads/).
 
 **How can I fix crashes of GAMS Studio when using the Open or Save dialog?**
 
