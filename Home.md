@@ -22,3 +22,5 @@ As far as we know this issue is related to third party software, e.g. older vers
 **How can I get rid of drawing issues of GAMS Studio (like a missing menu bar after a GAMS Studio resize)?**
 
 So far this issue has only been experienced on laptops with some Intel graphics chips. If your laptop has a second GPU try to tie GAMS Studio to the non Intel GPU or try the latest driver version of your Intel GPU.
+
+In some cases the driver has to be updated via `Panel->System and Security->System->Device Manager->Display Adapters->Intel HD Graphics ...->Update driver`.
