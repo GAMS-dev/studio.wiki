@@ -17,7 +17,7 @@ Depending on your Microsoft Windows version some Visual C++ Redistributable depe
 
 **How can I fix crashes of GAMS Studio when using the Open or Save dialog?**
 
-As far as we know this issue is related to third party software, e.g. older versions of "Dell Backup and Recovery". In some cases a update of "Dell Backup and Recovery" or switching off the Windows Explorer integration will not solve the problem, so we recommend to uninstall the software.
+As far as we know this issue is related to third party software, e.g. older versions of "Dell Backup and Recovery". In some cases an update of "Dell Backup and Recovery" or switching off the Windows Explorer integration will not solve the problem, so we recommend to uninstall the software.
 
 **How can I get rid of drawing issues of GAMS Studio (like a missing menu bar after a GAMS Studio resize)?**
 
