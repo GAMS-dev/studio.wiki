@@ -8,7 +8,6 @@
 | --- | --- | --- |
 | macOS | studio-x.y.z.dmg | clang build on High Sierra |
 | Linux | studio-x.y.z.AppImage | gcc build delivered as [AppImage](https://appimage.org/) |
-| Windows 32-bit | studio-x.y.z-x86.dmg | VS 2015 build on Windows 10 |
 | Windows 64-bit | studio-x.y.z-x64.dmg | VS 2017 Community build on Windows 10 |
 
 **On Microsoft Windows GAMS Studio does not start because of missing DLLs. What should I do?**
