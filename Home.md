@@ -4,11 +4,11 @@
 
 **Which platforms are supported?**
 
-| Platform | Asset | Comment |
-| --- | --- | --- |
-| macOS | studio-x.y.z.dmg | clang build on High Sierra |
-| Linux | studio-x.y.z.AppImage | gcc build delivered as [AppImage](https://appimage.org/) |
-| Windows 64-bit | studio-x.y.z-x64.dmg | VS 2017 Community build on Windows 10 |
+| Platform | Asset |
+| --- | --- |
+| macOS | GAMS_Studio-x.y.z-x86_64.dmg |
+| Linux | GAMS_Studio-x.y.z-x86_64.AppImage |
+| Windows 64-bit | GAMS_Studio-x.y.z-x86_64.zip |
 
 **On Microsoft Windows GAMS Studio does not start because of missing DLLs. What should I do?**
 
