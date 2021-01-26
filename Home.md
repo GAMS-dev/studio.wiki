@@ -6,9 +6,9 @@
 
 | Platform | Asset |
 | --- | --- |
-| macOS (Intel) | GAMS_Studio-x.y.z-x86_64.dmg |
+| macOS | GAMS_Studio-x.y.z-x86_64.dmg |
 | Linux | GAMS_Studio-x.y.z-x86_64.AppImage |
-| Windows 64-bit | GAMS_Studio-x.y.z-x86_64.zip |
+| Windows | GAMS_Studio-x.y.z-x86_64.zip |
 
 **On Microsoft Windows GAMS Studio does not start because of missing DLLs. What should I do?**
 
