@@ -17,12 +17,12 @@ Depending on your Microsoft Windows version some Visual C++ Redistributable depe
 **How can I fix crashes of GAMS Studio when using the Open or Save dialog?**  
 As far as we know this issue is related to third party software, e.g. older versions of "Dell Backup and Recovery". We recommend to update, switch off or uninstall the software. 
 
-**How can I get rid of drawing issues of GAMS Studio (like a missing menu bar after a GAMS Studio resize)?**  
-So far this issue has only been experienced on laptops with some Intel graphics chips. If your laptop has a second GPU try to tie GAMS Studio to the non Intel GPU or try the latest driver version of your Intel GPU.  
+**How can I get rid of drawing issues of GAMS Studio on Windows?**  
+So far the issue, of a missing menu bar after a GAMS Studio resize, has only been experienced on laptops with some Intel graphics chips. If your laptop has a second GPU try to tie GAMS Studio to the non Intel GPU or try the latest driver version of your Intel GPU.  
 In some cases the driver has to be updated via `Panel->System and Security->System->Device Manager->Display Adapters->Intel HD Graphics ...->Update driver`.
 
 **GAMS Studio freezes on startup and crashes after ~30 seconds. What can I do?**  
 There is probably a stale .lock file in the settings folder. Delete that manually and try starting Studio again.  
 You can find the Studio settings at the following locations:
-- Windows:  C:\Users\USERNAME\AppData\Roaming\GAMS\
-- MacOS & Linux: $HOME/.config/GAMS/
+- Windows:  `C:\Users\USERNAME\AppData\Roaming\GAMS\`
+- MacOS & Linux: `$HOME/.config/GAMS/`
