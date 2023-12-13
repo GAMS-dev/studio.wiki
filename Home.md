@@ -10,6 +10,12 @@
 | Linux | GAMS_Studio-x.y.z-x86_64.AppImage |
 | Windows | GAMS_Studio-x.y.z-x86_64.zip |
 
+**How to update the Launchpad (macOS) when GAMS Studio is not listed anymore?**
+
+Run the following command to reset your Launchpad.
+
+`defaults write com.apple.dock ResetLaunchPad -bool true; killall Dock`
+
 **On Microsoft Windows GAMS Studio does not start because of missing DLLs. What should I do?**
 
 Depending on your Microsoft Windows version some Visual C++ Redistributable dependencies might be missing. To solve the issue you have to install the [Visual C++ Redistributable for Visual Studio 2019](https://www.visualstudio.com/downloads/) package.
