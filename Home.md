@@ -2,14 +2,6 @@
 
 ## Frequently asked questions (FAQ)
 
-**Which platforms are supported?**
-
-| Platform | Asset |
-| --- | --- |
-| macOS | GAMS_Studio-x.y.z-x86_64.dmg |
-| Linux | GAMS_Studio-x.y.z-x86_64.AppImage |
-| Windows | GAMS_Studio-x.y.z-x86_64.zip |
-
 **How to update the Launchpad (macOS) when GAMS Studio is not listed anymore?**
 
 Run the following command to reset your Launchpad.
