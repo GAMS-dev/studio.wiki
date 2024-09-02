@@ -10,7 +10,7 @@ Run the following command to reset your Launchpad.
 
 **On Microsoft Windows GAMS Studio does not start because of missing DLLs. What should I do?**
 
-Depending on your Microsoft Windows version some Visual C++ Redistributable dependencies might be missing. To solve the issue you have to install the [Visual C++ Redistributable for Visual Studio 2019](https://www.visualstudio.com/downloads/) package.
+Depending on your Microsoft Windows version some Visual C++ Redistributable dependencies might be missing. To solve the issue you have to install the Visual C++ Redistributable for Visual Studio. This package is shipped with GAMS Studio and you find it at `<GAMS System Directory>/studio/vc_redist.x64.exe`.
 
 **How can I fix crashes of GAMS Studio when using the Open or Save dialog?**  
 As far as we know this issue is related to third party software, e.g. older versions of "Dell Backup and Recovery". We recommend to update, switch off or uninstall the software. 
